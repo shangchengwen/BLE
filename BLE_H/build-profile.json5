@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\SSS\\.ohos\\config\\default_BLE_H_2kN_ldEBEIYpyFPAia96GKqdrXPujaT-MpcN8u_3h3s=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A72AEA6CE5E16D0474E141FDE6081917407226B04E7C80C5F5F42FE745E0534695944BB2E86CC",
+          "profile": "C:\\Users\\SSS\\.ohos\\config\\default_BLE_H_2kN_ldEBEIYpyFPAia96GKqdrXPujaT-MpcN8u_3h3s=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\SSS\\.ohos\\config\\default_BLE_H_2kN_ldEBEIYpyFPAia96GKqdrXPujaT-MpcN8u_3h3s=.p12",
+          "storePassword": "0000001A3B024706BF3A2D5967B859CEEECA58208B06021214448A0A7C732A5847F7A30A4BCBDDA4974B"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.0(23)",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
